@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Skills Test</title>
+
+</head>
+
+<body>
+
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: 30px;">
+
+    <h1>Food Ordering System</h1>
+
+    <h3>Menu</h3>
+        
+    <form>
+
+        <label for="food1">Brookies</label>
+        <input type="checkbox" id="food1" value="299"><br>
+        <label for="food2">Tarts</label>
+        <input type="checkbox" id="food2" value="99"><br>
+        <label for="food3">Milkshakes</label>
+        <input type="checkbox" id="food3" value="160"><br>
+        <label for="food4">Juice</label>
+        <input type="checkbox" id="food4" value="80"><br>
+        <label for="food5">Bottled Water</label>
+        <input type="checkbox" id="food5" value="20"><br>
+
+    </form>
+
+    <h3>Contact Details</h3>
+
+    <form>
+
+        <input type="text" id="User" placeholder="Enter you name"><br>
+        <input type="text" id="Address" placeholder="Enter you address"><br>
+        <input type="number" id="Number" placeholder="Enter you number"><br>
+        <input type="button" value="Generate Message" py-click="ordering_system">
+
+    </form>
+
+    </div>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 container-box text-center">
+            <script type="py" src="./main.py"></script>
+
+            <div id="output" style="white-space:pre-wrap; margin-top: 20px; text-align: center; margin-left: auto; margin-right: auto; width: fit-content;">
+
+            </div>
+        </div>
+    </div>
+</div>
+    
+</body>
+</html>
